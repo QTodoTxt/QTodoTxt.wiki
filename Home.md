@@ -7,7 +7,7 @@ To run the application without installing just:
 * Run:
   * On Linux/Mac: bin/qtodotxt
   * On Windows: bin/qtodotxt.pyw
-Be sure to have all [prerequisites](http://google.com) installed !
+Be sure to have all [prerequisites](https://github.com/mNantern/QTodoTxt/wiki/User-documentation) installed !
 
 #### Downloads
 Latest stable release:
