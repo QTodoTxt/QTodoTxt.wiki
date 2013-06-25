@@ -21,3 +21,4 @@ Latest stable release:
 - Stable and older releases: [Downloads](https://github.com/mNantern/QTodoTxt/wiki/Releases)
 - [Changelog](https://github.com/mNantern/QTodoTxt/wiki/Changelog)
 - [Defects and Enhancements](https://github.com/mNantern/QTodoTxt/issues)
+- [Screenshots](https://github.com/mNantern/QTodoTxt/wiki/Screenshots)
