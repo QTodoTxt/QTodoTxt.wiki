@@ -1,5 +1,5 @@
-# Main view
+## Main view
 
-# Edit view
+## Edit view
 
-# Filters
+## Filters
