@@ -1,4 +1,14 @@
 # Changelog
+
+## v1.1.0
+### Bug
+- [Autocomplete does not work in the middle of a task](https://github.com/mNantern/QTodoTxt/issues/15)
+
+### Enhancement
+- [Add an option to enable autosave](https://github.com/mNantern/QTodoTxt/issues/16)
+- [Add an option to archive completed tasks](https://github.com/mNantern/QTodoTxt/issues/13)
+- [Strike completed tasks](https://github.com/mNantern/QTodoTxt/issues/14)
+
 ## v1.0.0
 ### Bug
 - [Add support for utf-8](https://github.com/mNantern/QTodoTxt/issues/1)
