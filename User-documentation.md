@@ -18,4 +18,7 @@ For manual install:
 - On Windows: execute 'bin/qtodotxt.pyw'
 
 ## Use it!
-
+### Useful shortcuts
+* **Create Task**: Inser, Ctrl+n or Ctrl+i
+* **Delete Task**: Delete
+* **Complete Task**: c or x
