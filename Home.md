@@ -10,10 +10,11 @@ To run the application without installing just:
 Be sure to have all [prerequisites](https://github.com/mNantern/QTodoTxt/wiki/User-documentation) installed !
 
 #### Downloads
-Latest stable release (v1.1.0):
-* For Ubuntu: [deb package](http://dl.bintray.com/mnantern/deb/qtodotxt_1.1.0_all.deb?direct)
+Latest stable release (v1.2.0):
+* For Ubuntu: [deb package](http://dl.bintray.com/mnantern/deb/qtodotxt_1.2.0_all.deb)
 * For Windows: [Windows installer](http://dl.bintray.com/mnantern/generic/qtodotxt_1.1.0.exe?direct)
-* Linux: [tar.gz archive](https://github.com/mNantern/QTodoTxt/archive/1.1.0.tar.gz)
+* For Mac Os X: [Mac Os Installer](http://dl.bintray.com/mnantern/generic/QTodoTxt.dmg)
+* Linux: [tar.gz archive](https://github.com/mNantern/QTodoTxt/archive/1.2.0.tar.gz)
 
 #### Documentation
 
