@@ -24,3 +24,9 @@ For manual install:
 * **Complete Task**: c or x
 * **Edit Task**: Enter
 * **Save List**: Strg+S
+
+### Behaviour description
+* **Hyperlinks**: Are recognized automatically if starting with 'http://', 'https://', 'ftp://', etc.
+* **Sorting**: Is done automatically at first on priorities and within this order alphabetically
+
+
