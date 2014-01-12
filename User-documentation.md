@@ -22,3 +22,5 @@ For manual install:
 * **Create Task**: Inser, Ctrl+n or Ctrl+i
 * **Delete Task**: Delete
 * **Complete Task**: c or x
+* **Edit Task**: Enter
+* **Save List**: Strg+S
