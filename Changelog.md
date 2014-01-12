@@ -1,5 +1,18 @@
 # Changelog
 
+
+## v1.2.0
+### Bug
+- [Enter touch doesn't work on Mac Os X](https://github.com/mNantern/QTodoTxt/issues/29)
+
+### Enhancement
+- [Support of futureTasks](https://github.com/mNantern/QTodoTxt/pull/30)
+- [Filter tasks](https://github.com/mNantern/QTodoTxt/issues/18)
+- [Autosort of contexts and project trees](https://github.com/mNantern/QTodoTxt/issues/20)
+- [Build a Mac Os package](https://github.com/mNantern/QTodoTxt/issues/23)
+- [Show number of items on Tree](https://github.com/mNantern/QTodoTxt/issues/28)
+- [Improve tasks presentation](https://github.com/mNantern/QTodoTxt/issues/31)
+
 ## v1.1.0
 ### Bug
 - [Autocomplete does not work in the middle of a task](https://github.com/mNantern/QTodoTxt/issues/15)
