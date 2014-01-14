@@ -28,5 +28,5 @@ For manual install:
 ### Behaviour description
 * **Hyperlinks**: Are recognized automatically if starting with 'http://', 'https://', 'ftp://', etc.
 * **Sorting**: Is done automatically at first on priorities and within this order alphabetically
-
-
+* **Due dates format**: "due:YYYY-MM-DD" (other formats can lead to strange behaviour)
+* **Due dates color**: red = today or past; yellow = within the following week; black = more than one week
