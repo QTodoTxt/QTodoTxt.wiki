@@ -14,12 +14,12 @@ To install on Windows:
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
 
 For manual install:
-- On Linux: execute 'bin/qtodotxt'
-- On Windows: execute 'bin/qtodotxt.pyw'
+* ** On Linux: execute 'bin/qtodotxt'
+* ** On Windows: execute 'bin/qtodotxt.pyw'
 
 Command line arguments support:
--f/--file - allows opening a file from the command line
--q/--quickadd - opens the add-task dialog and exits the application when done
+* ** -f/--file - allows opening a file from the command line
+* ** -q/--quickadd - opens the add-task dialog and exits the application when done
 
 ## Use it!
 ### Useful shortcuts
