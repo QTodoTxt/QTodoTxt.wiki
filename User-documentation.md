@@ -17,6 +17,10 @@ For manual install:
 - On Linux: execute 'bin/qtodotxt'
 - On Windows: execute 'bin/qtodotxt.pyw'
 
+Command line arguments support:
+-f/--file - allows opening a file from the command line
+-q/--quickadd - opens the add-task dialog and exits the application when done
+
 ## Use it!
 ### Useful shortcuts
 * **Create Task**: Inser, Ctrl+n or Ctrl+i
