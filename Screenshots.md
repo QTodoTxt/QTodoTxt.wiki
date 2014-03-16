@@ -1,6 +1,6 @@
 ## Main view
 
-[[screenshots/QTodoTxt.png]]
+[[screenshots/QTodoTxt_main_view.png]]
 
 ## Edit view
 
@@ -8,4 +8,8 @@
 
 ## Filters
 
-[[screenshots/QTodoTxt-Filter.png]]
+### Tree filters
+[[screenshots/QTodoTxt_tree_filters.png]]
+
+### Text filter
+[[screenshots/QTodoTxt_text_filter.png]]
