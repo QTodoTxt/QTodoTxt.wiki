@@ -21,4 +21,9 @@ We will build the package with py2app and [Inno Setup](http://www.jrsoftware.org
 2. Open packaging/Windows/installer.iss with Inno Setup and press the button **Run**
 3. The package is in `packaging\Windows\build\installer`
 
+# Debian
 
+And last but never least Linux packaging:
+
+1. Go to packaging/Debian and run as root `python buildDebPackage.py <tag>` . For 1.3.0 you will run `python buildDebPackage.py 1.3.0`.
+2. Your package should be in /tmp/. Run the command `lintian <package_path>` to check for errors in packaging.
