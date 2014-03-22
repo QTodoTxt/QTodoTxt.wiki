@@ -23,3 +23,4 @@ Latest stable release (v1.2.0):
 - [Changelog](https://github.com/mNantern/QTodoTxt/wiki/Changelog)
 - [Defects and Enhancements](https://github.com/mNantern/QTodoTxt/issues)
 - [Screenshots](https://github.com/mNantern/QTodoTxt/wiki/Screenshots)
+- [Building QTodoTxt Binaries](https://github.com/mNantern/QTodoTxt/wiki/Building-QTodoTxt-Binaries)
