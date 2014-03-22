@@ -11,4 +11,4 @@ We will build the package with py2app and [DMG Architect](https://itunes.apple.c
 
 1. From packaging/MacOs run `python setup.py py2app`
 2. Open packaging/MacOs/build.dmgpkg with DMG Architect and press the button **Build** and then **Finalize**
-3. Binary app is in dist/qtodotxt.app
+3. Binary app is in dist/qtodotxt.app and the package is in your DMG directory (`/Users/matt/Documents/DMG Architect` for me)
