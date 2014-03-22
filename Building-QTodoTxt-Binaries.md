@@ -12,3 +12,13 @@ We will build the package with py2app and [DMG Architect](https://itunes.apple.c
 1. From packaging/MacOs run `python setup.py py2app`
 2. Open packaging/MacOs/build.dmgpkg with DMG Architect and press the button **Build** and then **Finalize**
 3. Binary app is in dist/qtodotxt.app and the package is in your DMG directory (`/Users/matt/Documents/DMG Architect` for me)
+
+# Windows
+
+We will build the package with py2app and [Inno Setup](http://www.jrsoftware.org/isinfo.php).
+
+1. From packaging/Windows run `python.exe setup.py py2exe`
+2. Open packaging/Windows/installer.iss with Inno Setup and press the button **Run**
+3. The package is in `packaging\Windows\build\installer`
+
+
