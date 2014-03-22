@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.3.0
+### Bug
+- [Keep Old filter after action](https://github.com/mNantern/QTodoTxt/issues/35)
+- [Value error for incorrect Date format](https://github.com/mNantern/QTodoTxt/issues/38)
+- [Double click doesn't open the edit-task](https://github.com/mNantern/QTodoTxt/issues/40)
+- [Debian package reported as "poor quality"](https://github.com/mNantern/QTodoTxt/issues/45)
+- [Does not work on XP 32 bits](https://github.com/mNantern/QTodoTxt/issues/48)
+
+### Enhancement
+- [Keyboard shortcuts to change priority of selected task](https://github.com/mNantern/QTodoTxt/pull/46)
+- [Make search and auto-complete case insensitive](https://github.com/mNantern/QTodoTxt/pull/39)
+- [GitHub Page for QTodoTxt](https://github.com/mNantern/QTodoTxt/pull/50)
+- [Setup Travis CI](https://github.com/mNantern/QTodoTxt/pull/42)
 
 ## v1.2.0
 ### Bug
