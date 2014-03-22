@@ -1,0 +1,14 @@
+This page will show you how to build a binary version of QTodoTxt for:
+* Mac Os X
+* Windows
+* Debian
+
+For each environment you have to check before that you can run QTodoTxt from command line with no errors. See [here for more details.](https://github.com/mNantern/QTodoTxt/wiki#quick-run)
+
+# Mac Os X
+
+We will build the package with py2app and [DMG Architect](https://itunes.apple.com/fr/app/dmg-architect-disk-builder/id426104753).
+
+1. From packaging/MacOs run `python setup.py py2app`
+2. Open packaging/MacOs/build.dmgpkg with DMG Architect and press the button **Build** and then **Finalize**
+3. Binary app is in dist/qtodotxt.app
