@@ -38,4 +38,5 @@ Command line arguments support:
 
 ## Tips!
 * **Distraction-Free Priorities:**  To focus on a single priority, such as (A) tasks, type (A), A), or (A in the search filter.  Clicking on a project or context will now show just the (A) priorities, which is great if you want to focus on your top priorities without distraction.  Best part is that the filter criteria remains until you reset it!
+* **DropBox Integration:**  QTodoTxt works well with DropBox.  Here is a helpful hint when using DropBox, especially if you make changes to your todo.txt file remotely:  Your remote changes will not be reflected in your running QTodoTxt automatically.  Exit QTodoTxt, then re-load it to see your remote changes.  QTodoTxt doesn't have an auto-refresh capability as of this writing.
 
