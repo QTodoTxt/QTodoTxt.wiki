@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.4.0
+### Enhancement
+- [Auto-reload function](https://github.com/mNantern/QTodoTxt/pull/99)
+- [New QTodoTxt Logo](https://github.com/mNantern/QTodoTxt/issues/79)
+- [More priority level](https://github.com/mNantern/QTodoTxt/issues/78)
+- [Remember window size and sidepanel position](https://github.com/mNantern/QTodoTxt/issues/71)
+- [Adding AND and OR syntax to the text filter](https://github.com/mNantern/QTodoTxt/pull/55)
+- [Autocomplete from completed tasks](https://github.com/mNantern/QTodoTxt/issues/41)
+- [Save todo.txt only when a task is modified or created](https://github.com/mNantern/QTodoTxt/issues/22)
+
+### Bug
+- [URL only task are not displayed correctly](https://github.com/mNantern/QTodoTxt/issues/95)
+- [Improve readability of selected task](https://github.com/mNantern/QTodoTxt/issues/59)
+- [Missing sys tray icon on Mac Os X](https://github.com/mNantern/QTodoTxt/issues/52)
+- [Crash on Mac](https://github.com/mNantern/QTodoTxt/issues/36)
+- [Error: AttributeError: 'NoneType' object has no attribute 'setText' after removing task](https://github.com/mNantern/QTodoTxt/issues/33)
+
 ## v1.3.0
 ### Bug
 - [Keep Old filter after action](https://github.com/mNantern/QTodoTxt/issues/35)
