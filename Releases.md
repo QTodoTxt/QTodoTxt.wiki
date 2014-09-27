@@ -1,5 +1,11 @@
 # Download Packages
 
+## v1.4.0
+- Ubuntu: [deb package](http://dl.bintray.com/mnantern/deb/qtodotxt_1.4.0_all.deb)
+- Windows: [Windows installer](http://dl.bintray.com/mnantern/generic/qtodotxt_1.4.0.exe)
+- Mac Os X: [Mac Os Installer](http://dl.bintray.com/mnantern/generic/QTodoTxt_1.4.0.dmg)
+- Archive: [tar.gz archive](https://github.com/mNantern/QTodoTxt/archive/1.4.0.tar.gz)
+
 ## v1.3.0
 - Ubuntu: [deb package](http://dl.bintray.com/mnantern/deb/qtodotxt_1.3.0_all.deb)
 - Windows: [Windows installer](http://dl.bintray.com/mnantern/generic/qtodotxt_1.3.0.exe)
