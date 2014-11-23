@@ -42,5 +42,5 @@ Command line arguments support:
 
 ## Issue
 * **Upgrade from v1.3 to v1.4:** Normally the upgrade works without issue but sometimes QTodoTxt doesn't start properly after (see [issue #102: v1.4 not run](https://github.com/mNantern/QTodoTxt/issues/102)). To fix that you can rename your config file to start with a new one (if it's still doesn't work, [open an issue](https://github.com/mNantern/QTodoTxt/issues)). Config file is in:
-** C:\Users\<Username>.qtodotxt.cfg on Windows
-** ~/.qtodotxt.cfg on MacOs X and Linux 
+    * C:\Users\<Username>.qtodotxt.cfg on Windows
+    * ~/.qtodotxt.cfg on MacOs X and Linux 
