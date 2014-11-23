@@ -7,8 +7,8 @@ To install on Linux:
 - Install PySide (in ubuntu: "sudo apt-get install python-pyside")
 
 To install on Windows:
-- Install [Python 2.7](http://www.python.org/download/)
-- Install [PySide (for Python 2.7)](http://qt-project.org/wiki/PySide_Binaries_Windows)
+- Install [Python 3.4](http://www.python.org/download/)
+- Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows)
 
 ## Run it !
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
