@@ -23,7 +23,7 @@ Command line arguments support:
 
 ## Use it!
 ### Useful shortcuts
-* **Create Task**: Inser, Ctrl+n or Ctrl+i
+* **Create Task**: Insert, Ctrl+n or Ctrl+i
 * **Delete Task**: Delete
 * **Complete Task**: c or x
 * **Edit Task**: Enter
