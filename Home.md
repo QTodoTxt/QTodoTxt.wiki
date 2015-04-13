@@ -24,3 +24,9 @@ To run the application without installing just:
   * On Linux/Mac: bin/qtodotxt
   * On Windows: bin/qtodotxt.pyw
 Be sure to have all [prerequisites](https://github.com/mNantern/QTodoTxt/wiki/User-documentation) installed !
+
+#### Thanks
+
+This software is developed with kind support by JetBrains using their [PyCharm IDE](https://www.jetbrains.com/pycharm/).
+
+[[https://www.jetbrains.com/pycharm/docs/logo_pycharm.png]]
