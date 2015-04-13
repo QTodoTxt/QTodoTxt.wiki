@@ -4,7 +4,7 @@
 If you don't use the package for your distribution, you can still run QTodoTxt without installation but you will need to install manually two things: python and pyside.
 
 To install on Linux:
-- Install PySide (in ubuntu: "sudo apt-get install python-pyside")
+- Install PySide (in Ubuntu: "sudo apt-get install python3-pyside")
 
 To install on Windows:
 - Install [Python 3.4](http://www.python.org/download/)
