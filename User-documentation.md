@@ -29,6 +29,8 @@ Command line arguments support:
 * **Edit Task**: Enter
 * **Save List**: Strg+S
 * **Search Tasks**: Ctrl+f
+* **Increase Task Priority**: +
+* **Decrease Task Priority**: -
 
 ### Behaviour description
 * **Hyperlinks**: Are recognized automatically if starting with 'http://', 'https://', 'ftp://', etc.
