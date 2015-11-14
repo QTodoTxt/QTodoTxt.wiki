@@ -37,6 +37,7 @@ Command line arguments support:
 * **Sorting**: Is done automatically at first on priorities and within this order alphabetically
 * **Due dates format**: "due:YYYY-MM-DD" (other formats can lead to strange behaviour)
 * **Due dates color**: red = today or past; orange = within the following week; black = more than one week
+* **Threshold dates format**: "t:YYYY-MM-DD" (other formats can lead to strange behaviour). You can show or hide tasks which did not reached their threshold date yet with the option "File -> Preferences -> Hide future tasks".
 
 ## Tips!
 * **Distraction-Free Priorities:**  To focus on a single priority, such as (A) tasks, type (A), A), or (A in the search filter.  Clicking on a project or context will now show just the (A) priorities, which is great if you want to focus on your top priorities without distraction.  Best part is that the filter criteria remains until you reset it!
