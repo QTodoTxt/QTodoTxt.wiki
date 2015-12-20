@@ -23,12 +23,12 @@ Command line arguments support:
 
 ## Use it!
 ### Useful shortcuts
-* **Create Task**: Insert, Ctrl+n or Ctrl+i
+* **Create Task**: Insert, Ctrl+N or Ctrl+I
 * **Delete Task**: Delete
-* **Complete Task**: c or x
+* **Complete Task**: C or X
 * **Edit Task**: Enter
-* **Save List**: Strg+S
-* **Search Tasks**: Ctrl+f
+* **Save List**: Ctrl+S
+* **Search Tasks**: Ctrl+F
 * **Increase Task Priority**: +
 * **Decrease Task Priority**: -
 
