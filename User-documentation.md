@@ -4,7 +4,7 @@
 If you don't use the package for your distribution, you can still run QTodoTxt without installation but you will need to install manually two things: python and pyside.
 
 To install on Linux:
-- Install PySide (in Ubuntu: "sudo apt-get install python3-pyside")
+- Install PySide (in Ubuntu: `sudo apt-get install python3-pyside`)
 
 To install on Windows:
 - Install [Python 3.4](http://www.python.org/download/)
@@ -14,12 +14,13 @@ To install on Windows:
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
 
 For manual install:
-* On Linux: execute 'bin/qtodotxt'
-* On Windows: execute 'bin/qtodotxt.pyw'
+* On Linux: execute `bin/qtodotxt`
+* On Windows: execute `bin/qtodotxt.pyw`
 
 Command line arguments support:
-* -f/--file - allows opening a file from the command line
-* -q/--quickadd - opens the add-task dialog and exits the application when done
+* `FILENAME`: opens file `FILENAME`
+* `-q` or `--quickadd`: opens the add-task dialog and exits the application when done
+* `-h` or `--help`: command line help (for more options and details)
 
 ## Use it!
 ### Useful shortcuts
