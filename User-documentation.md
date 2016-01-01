@@ -60,6 +60,7 @@ The method can handle parentheses in the search strings. Unlike most regex chara
 ## Tips!
 * **Distraction-Free Priorities:**  To focus on a single priority, such as (A) tasks, type (A), A), or (A in the search filter.  Clicking on a project or context will now show just the (A) priorities, which is great if you want to focus on your top priorities without distraction.  Best part is that the filter criteria remains until you reset it!
 * **DropBox Integration:**  QTodoTxt works well with DropBox and can now reload automatically your todo.txt file to reflect the last changes (even done outside QTodotxt)
+* **Formatting your tasks:** You can use *any* of the [supported HTML subset](http://doc.qt.io/qt-4.8/richtext-html-subset.html) to format your tasks. For example: `<b>Hello</b> <i>QTodoTxt!</i>` as a task description will gave you: **Hello** _QTodoTxt!_
 
 ## Issue
 * **Upgrade from v1.3 to v1.4:** Normally the upgrade works without issue but sometimes QTodoTxt doesn't start properly after (see [issue #102: v1.4 not run](https://github.com/mNantern/QTodoTxt/issues/102)). To fix that you can rename your config file to start with a new one (if it's still doesn't work, [open an issue](https://github.com/mNantern/QTodoTxt/issues)). Config file is in:
