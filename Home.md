@@ -1,32 +1,69 @@
-### QTodoTxt
-QTodoTxt is a cross-platform UI client for todo.txt files (see [todo.txt](http://todotxt.com)).
+# User Documentation
+## Prerequisites
 
-#### Downloads
-Latest stable release (v1.3.0):
-* For Ubuntu: [deb package](http://dl.bintray.com/mnantern/deb/qtodotxt_1.3.0_all.deb)
-* For Windows: [Windows installer](http://dl.bintray.com/mnantern/generic/qtodotxt_1.3.0.exe)
-* For Mac Os X: [Mac Os Installer](http://dl.bintray.com/mnantern/generic/QTodoTxt_1.3.0.dmg)
-* Linux: [tar.gz archive](https://github.com/mNantern/QTodoTxt/archive/1.3.0.tar.gz)
+If you don't use the package for your distribution, you can still run QTodoTxt without installation but you will need to install manually two things: python and pyside.
 
-#### Documentation
+To install on Linux:
+- Install PySide (in Ubuntu: `sudo apt-get install python3-pyside`)
 
-- [User documentation](https://github.com/mNantern/QTodoTxt/wiki/User-documentation)
-- Stable and older releases: [Downloads](https://github.com/mNantern/QTodoTxt/wiki/Releases)
-- [Changelog](https://github.com/mNantern/QTodoTxt/wiki/Changelog)
-- [Defects and Enhancements](https://github.com/mNantern/QTodoTxt/issues)
-- [Screenshots](https://github.com/mNantern/QTodoTxt/wiki/Screenshots)
-- [Building QTodoTxt Binaries](https://github.com/mNantern/QTodoTxt/wiki/Building-QTodoTxt-Binaries)
+To install on Windows:
+- Install [Python 3.4](http://www.python.org/download/)
+- Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows)
 
-#### Running from sources
-To run the application without installing just:
-* Download [latest code archive](https://github.com/mNantern/QTodoTxt/archive/master.zip)
-* Run:
-  * On Linux/Mac: bin/qtodotxt
-  * On Windows: bin/qtodotxt.pyw
-Be sure to have all [prerequisites](https://github.com/mNantern/QTodoTxt/wiki/User-documentation) installed !
+## Run it !
+If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
 
-#### Thanks
+For manual install:
+* On Linux: execute `bin/qtodotxt`
+* On Windows: execute `bin/qtodotxt.pyw`
 
-This software is developed with kind support by JetBrains using their [PyCharm IDE](https://www.jetbrains.com/pycharm/).
+Command line arguments support:
+* `FILENAME`: opens file `FILENAME`
+* `-q` or `--quickadd`: opens the add-task dialog and exits the application when done
+* `-h` or `--help`: command line help (for more options and details)
 
-[[https://www.jetbrains.com/pycharm/docs/logo_pycharm.png]]
+## Use it!
+### Useful shortcuts
+* **Create Task**: `Insert`, `Ctrl+N` or `Ctrl+I`
+* **Delete Task**: `Delete`
+* **Complete Task**: `C` or `X`
+* **Edit Task**: `Enter`
+* **Save List**: `Ctrl+S`
+* **Search Tasks**: `Ctrl+F`
+* **Increase Task Priority**: `+`
+* **Decrease Task Priority**: `-`
+
+### Behaviour description
+* **Hyperlinks**: Are recognized automatically if starting with `http://`, `https://`, `ftp://` etc.
+* **Sorting**: Is done automatically at first on priorities and within this order alphabetically
+* **Due dates format**: `due:YYYY-MM-DD` (other formats can lead to strange behaviour)
+* **Due dates color**: red = today or past; orange = within the following week; black = more than one week
+* **Threshold dates format**: `t:YYYY-MM-DD` (other formats can lead to strange behaviour). You can show or hide tasks which did not reached their threshold date yet with the option "File -> Preferences -> Hide future tasks".
+
+### Task filter
+The task filter can handle basic and/or/not conditions. The syntax is as follows:
+
+* AND-operator: `,` or ` ` (whitespace)
+* OR-operator: `|`
+* NOT-operator: prefixed `~` or prefixed `!`
+
+These operators follow the following order of precedence: OR, AND, NOT. So, for example:
+
+* `work job1 | home`: Either (matches 'work' AND 'job1') OR (matches 'home')
+* `norweigan blue ~dead | !parrot`: Either (matches 'norweigan' AND 'blue' AND does NOT match 'dead') OR (does NOT match 'parrot')
+
+Since the python re module is used, most of the escaped regex characters will also work when attached to one of the (comma- or space-delimited) strings. E.g.:
+* `\bcleese\b` will match 'cleese' but not 'johncleese'
+* `2014-\d\d-07` will match '2014-03-07' but not '2014-ja-07'
+
+The method can handle parentheses in the search strings. Unlike most regex characters, these don't need to be escaped since they are escaped automatically. So the search string `(B)` will match '(B) nail its feet to the perch'.
+
+## Tips!
+* **Distraction-Free Priorities:**  To focus on a single priority, such as (A) tasks, type `(A)`, `A)` or `(A` in the search filter.  Clicking on a project or context will now show just the (A) priorities, which is great if you want to focus on your top priorities without distraction.  Best part is that the filter criteria remains until you reset it!
+* **DropBox Integration:**  QTodoTxt works well with DropBox and can now reload automatically your todo.txt file to reflect the last changes (even when done outside QTodoTxt).
+* **Formatting your tasks:** You can use *any* of the [supported HTML subset](http://doc.qt.io/qt-4.8/richtext-html-subset.html) to format your tasks. For example: `<b>Hello</b> <i>QTodoTxt!</i>` as a task description will gave you: **Hello** _QTodoTxt!_
+
+## Issue
+* **Upgrade from v1.3 to v1.4:** Normally the upgrade works without issue but sometimes QTodoTxt doesn't start properly after (see [issue #102: v1.4 not run](https://github.com/mNantern/QTodoTxt/issues/102)). To fix that you can rename your config file to start with a new one (if it's still doesn't work, [open an issue](https://github.com/mNantern/QTodoTxt/issues)). Config file is in:
+    * `C:\Users\<Username>.qtodotxt.cfg` on Windows
+    * `~/.qtodotxt.cfg` on MacOs X and Linux 
