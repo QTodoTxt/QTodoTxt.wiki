@@ -1,13 +1,10 @@
 ## Main view
-
 [[screenshots/QTodoTxt_main_view.png]]
 
-## Edit view
-
-[[screenshots/QTodoTxt-Edit.png]]
+## Task edit
+[[screenshots/QTodoTxt_task_edit.png]]
 
 ## Filters
-
 ### Tree filters
 [[screenshots/QTodoTxt_tree_filters.png]]
 
