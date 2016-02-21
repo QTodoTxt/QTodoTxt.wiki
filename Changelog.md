@@ -1,4 +1,20 @@
 # Changelog
+## v1.5.0
+- [Use other icons](https://github.com/QTodoTxt/QTodoTxt/pull/210)
+- Improve user interface: [(1)](https://github.com/QTodoTxt/QTodoTxt/pull/191), [(2)](https://github.com/QTodoTxt/QTodoTxt/pull/211)
+- [Refactor task comparison](https://github.com/QTodoTxt/QTodoTxt/pull/209)
+- [Fix continuous integration](https://github.com/QTodoTxt/QTodoTxt/pull/202)
+- [Change priority handling, set default number of used priorities to 4](https://github.com/QTodoTxt/QTodoTxt/pull/184)
+- [Add filter for showing all tasks (including completed tasks)](https://github.com/QTodoTxt/QTodoTxt/pull/192)
+- [Add setup.py and allow program installation using pip](https://github.com/QTodoTxt/QTodoTxt/pull/190)
+- [Htmlize tasks in confirmation boxes](https://github.com/QTodoTxt/QTodoTxt/pull/197)
+- [Use QSettings instead of custom JSON-file to save program settings](https://github.com/QTodoTxt/QTodoTxt/pull/194)
+- [Enable line wrapping in the main task view for long task descriptions](https://github.com/QTodoTxt/QTodoTxt/pull/183)
+- [Allow opening files within file explorer (linux), adjust command line parameters](https://github.com/QTodoTxt/QTodoTxt/pull/158)
+- [Add toolbar and contextual menu](https://github.com/QTodoTxt/QTodoTxt/pull/151)
+- [Implement NOT-Operator for task search](https://github.com/QTodoTxt/QTodoTxt/pull/152)
+- [Add autocomplete for due dates](https://github.com/QTodoTxt/QTodoTxt/pull/124)
+- [Add Due filters](https://github.com/QTodoTxt/QTodoTxt/pull/123)
 
 ## v1.4.0
 ### Enhancement
