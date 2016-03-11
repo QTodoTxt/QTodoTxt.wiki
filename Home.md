@@ -10,6 +10,8 @@ To install on Windows:
 - Install [Python 3.4](http://www.python.org/download/)
 - Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows) if qtdodotxt version <= 1.5 or PyQt5 ofr qtodotxt >= 1.6 (https://www.riverbankcomputing.com/software/pyqt/download5)
 
+It is also possible to use winpython on windows which come with python and PyQt5 https://winpython.github.io/
+
 ## Run it !
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
 
