@@ -4,6 +4,7 @@
 - add action for hiding/showing completed tasks
 - add action for hiding/showing future tasks
 - add action for hiding/showing sidebar
+
 ## v1.5.0
 - [Use other icons](https://github.com/QTodoTxt/QTodoTxt/pull/210)
 - Improve user interface: [(1)](https://github.com/QTodoTxt/QTodoTxt/pull/191), [(2)](https://github.com/QTodoTxt/QTodoTxt/pull/211)
