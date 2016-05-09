@@ -41,6 +41,7 @@ Command line arguments support:
 * **Due dates format**: `due:YYYY-MM-DD` (other formats can lead to strange behaviour)
 * **Due dates color**: red = today or past; orange = within the following week; black = more than one week
 * **Threshold dates format**: `t:YYYY-MM-DD` (other formats can lead to strange behaviour). You can show or hide tasks which did not reached their threshold date yet with the option "File -> Preferences -> Hide future tasks".
+* **Auto archive**: Application only auto-archives items completed while auto-archive option is enabled. Tasks completed during auto-archive option being disabled remain but are displayed using strike trough font.
 
 ### Task filter
 The task filter can handle basic and/or/not conditions. The syntax is as follows:
