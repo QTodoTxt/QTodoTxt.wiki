@@ -22,7 +22,7 @@ Also, [PyQT5](https://www.riverbankcomputing.com/software/pyqt/download5) and [S
 
 Hint: if using QT enabled [WinPython](http://winpython.github.io/) all Python related depenencies are already met.
 
-1. Open file \packaging\Windows\setup.py  and modify [data_files] section to reflect your Python installation configuration.
+1. Open file `\packaging\Windows\setup.py`  and modify [data_files] section to reflect your Python installation configuration.
 2. From packaging/Windows run `python.exe setup.py py2exe`
 3. Open packaging/Windows/installer.iss with Inno Setup and press the button **Run**
 4. The package is in `packaging\Windows\build\installer`
