@@ -6,6 +6,11 @@ If you don't use the package for your distribution, you can still run QTodoTxt w
 To install on Linux:
 - Install PySide (in Ubuntu: `sudo apt-get install python3-pyside`)
 
+and additionally, if qtodotxt version >= 1.6:
+- Install PyQt5 (in Ubuntu: `sudo apt-get install python3-pyqt5`)
+- Install dateutil (in Ubuntu: `sudo apt-get install python3-dateutil`)
+
+
 To install on Windows:
 - Install [Python 3.4](http://www.python.org/download/)
 - Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows) if qtdodotxt version <= 1.5 or PyQt5 ofr qtodotxt >= 1.6 (https://www.riverbankcomputing.com/software/pyqt/download5)
