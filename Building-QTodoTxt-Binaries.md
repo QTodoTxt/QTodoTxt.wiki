@@ -17,7 +17,7 @@ We will build the package with py2app and [DMG Architect](https://itunes.apple.c
 
 
 # Windows
-We will build the package with py2app and [Inno Setup](http://www.jrsoftware.org/isinfo.php).
+We will build the package with py2exe and [Inno Setup](http://www.jrsoftware.org/isinfo.php).
 Also, [PyQT5](https://www.riverbankcomputing.com/software/pyqt/download5) and [SIP](https://www.riverbankcomputing.com/software/sip/download) is required.  
 
 Hint: if using QT enabled [WinPython](http://winpython.github.io/) all Python related depenencies are already met.
