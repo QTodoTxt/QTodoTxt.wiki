@@ -28,6 +28,7 @@ For manual install:
 Command line arguments support:
 * `FILENAME`: opens file `FILENAME`
 * `-q` or `--quickadd`: opens the add-task dialog and exits the application when done
+* `-l` or `--loglevel`: set one of these logging levels: DEBUG, INFO, WARNING, ERROR, CRITICAL
 * `-h` or `--help`: command line help (for more options and details)
 
 ## Use it!
