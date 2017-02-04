@@ -3,7 +3,7 @@
 
 If you don't use the package for your distribution, you can still run QTodoTxt without installation but you will need to install manually two things: python and pyside.
 
-To install on Linux:
+### To install on Linux:
 - Install PySide (in Ubuntu: `sudo apt-get install python3-pyside`)
 
 and additionally, if qtodotxt version >= 1.6:
@@ -11,19 +11,38 @@ and additionally, if qtodotxt version >= 1.6:
 - Install dateutil (in Ubuntu: `sudo apt-get install python3-dateutil`)
 
 
-To install on Windows:
+### To install on Windows:
 - Install [Python 3.4](http://www.python.org/download/)
-- Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows) if qtdodotxt version <= 1.5 or PyQt5 ofr qtodotxt >= 1.6 (https://www.riverbankcomputing.com/software/pyqt/download5)
+- Install [PySide (for Python 3.4)](http://qt-project.org/wiki/PySide_Binaries_Windows) if qtdodotxt version <= 1.5 or PyQt5 for qtodotxt >= 1.6 (https://www.riverbankcomputing.com/software/pyqt/download5)
 - Install dateutil (`pip install python-dateutil`)
 
 It is also possible to use winpython on windows which come with python and PyQt5 https://winpython.github.io/
 
+
+### To install on Mac:
+The easiest way to install the needed dependencies on a mac is via the command-line package manager [homebrew](http://brew.sh):
+- Update homebrew to get the latest formulae: `$ brew update`
+- Install python3: `brew install python3`
+- Install python bindings for Qt:
+    - If qtodotxt version <= 1.5: `brew install pyside --with-python3`
+    - If qtodotxt version >=1.6: `brew install pyqt5`
+- Install dateutil: `pip3 install python-dateutil`
+
+
 ## Run it !
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
 
-For manual install:
-* On Linux: execute `bin/qtodotxt`
-* On Windows: execute `bin/qtodotxt.pyw`
+If you have cloned or downloaded the QTodoTxt source, the easiest way to run QTodoTxt is:
+* On Linux and mac: execute `bin/qtodotxt`
+* On Windows: execute `python bin\qtodotxt.pyw`
+
+Alternatively, if QTodoTxt has been installed as a python package, you can run it from the command-line executable:
+
+    $ qtodotxt
+
+QTodoTxt can also be run like this, for cases where you really need to specify the python interpreter:
+
+    $ python3 -c "import qtodotxt.app as app; app.run()"
 
 Command line arguments support:
 * `FILENAME`: opens file `FILENAME`
