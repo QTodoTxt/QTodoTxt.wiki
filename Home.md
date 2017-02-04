@@ -22,6 +22,7 @@ It is also possible to use winpython on windows which come with python and PyQt5
 ### To install on Mac:
 The easiest way to install the needed dependencies on a mac is via the command-line package manager [homebrew](http://brew.sh):
 - Update homebrew to get the latest formulae: `$ brew update`
+- Install the MacOS Command Line Tools package (required because homebrew builds python from source locally): `xcode-select --install`
 - Install python3: `brew install python3`
 - Install python bindings for Qt:
     - If qtodotxt version <= 1.5: `brew install pyside --with-python3`
