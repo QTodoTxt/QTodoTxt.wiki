@@ -28,6 +28,8 @@ The easiest way to install the needed dependencies on a mac is via the command-l
     - If qtodotxt version >=1.6: `brew install pyqt5`
 - Install dateutil: `pip3 install python-dateutil`
 
+If homebrew is not an option for your system, you may wish to take a look at [this guide to installing PyQt5 on a mac](https://gist.github.com/guillaumevincent/10983814).  Good luck!
+
 
 ## Run it !
 If you installed QTodoTxt with binary package you have an executable in your path. Just run it.
