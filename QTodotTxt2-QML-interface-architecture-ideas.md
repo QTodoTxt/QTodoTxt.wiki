@@ -22,4 +22,5 @@ Questions:
 -> I guess the texteditor from qml-examples is a good resource for basic functions of the UI: http://doc.qt.io/qt-5/qtquickcontrols-texteditor-qml-main-qml.html
 I think, all dialogs should be written directly in qml.
 
-* 
+* Its possibly letting qml manage the settings: http://doc.qt.io/qt-5/qml-qt-labs-settings-settings.html
+    Do you want to keep this in python or use qml?
