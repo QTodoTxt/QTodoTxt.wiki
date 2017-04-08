@@ -20,5 +20,6 @@ Using Qml will enforce a better model for separation of UI and logic and offer m
 Questions:
 * Should dialogs be generated from controller or QML? controller for errors I guess, but what about file open?
    -> I guess the texteditor from qml-examples is a good resource for basic functions of the UI: http://doc.qt.io/qt-5/qtquickcontrols-texteditor-qml-main-qml.html
+I think, all dialogs should be written directly in qml.
 
 * 
