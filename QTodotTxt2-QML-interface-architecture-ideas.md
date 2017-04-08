@@ -13,8 +13,8 @@ Using Qml will enforce a better model for separation of UI and logic and offer m
 * Keep controller idea but controller should not have direct access to objects deep in QML. QML should use modelss and pulls data from controller (see best practice link above)
 * Looks like actions should be defined in QML and read/set properties in or call methods in controller
 * Controller will have two main list properties:
-    ** filteredTasks which is used as model for TaskListView
-    ** Tasks which will all contain all existings tasks
+    * filteredTasks which is used as model for TaskListView
+    * Tasks which will all contain all existings tasks
 * Need to add a Python class to be used as model for FilterTreeView in QML (currently done in FilterView!)
 
 Questions:
