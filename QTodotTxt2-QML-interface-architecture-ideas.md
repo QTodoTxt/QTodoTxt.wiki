@@ -24,3 +24,5 @@ I think, all dialogs should be written directly in qml.
 
 * Its possibly letting qml manage the settings: http://doc.qt.io/qt-5/qml-qt-labs-settings-settings.html
     Do you want to keep this in python or use qml?
+
+* how about themeing support? do you want to keep the icons, colors etc.?
