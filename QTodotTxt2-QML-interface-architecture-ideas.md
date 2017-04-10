@@ -26,3 +26,5 @@ I think, all dialogs should be written directly in qml.
     Do you want to keep this in python or use qml? as you want, if you think it is better in qml we can try
 
 * how about themeing support? do you want to keep the icons, colors etc.? I added an issue for that. 
+
+* How should we integrate python and qml? Export an instance or a class to qml or create a qmlplugin?
