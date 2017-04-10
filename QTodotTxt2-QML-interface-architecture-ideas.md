@@ -23,8 +23,15 @@ Questions:
 I think, all dialogs should be written directly in qml.
 
 * Its possibly letting qml manage the settings: http://doc.qt.io/qt-5/qml-qt-labs-settings-settings.html
-    Do you want to keep this in python or use qml? as you want, if you think it is better in qml we can try
+    Do you want to keep this in python or use qml? 
 
-* how about themeing support? do you want to keep the icons, colors etc.? I added an issue for that. 
+** as you want, if you think it is better in qml we can try
+
+* how about themeing support? do you want to keep the icons, colors etc.? 
+
+** I added an issue for that. 
 
 * How should we integrate python and qml? Export an instance or a class to qml or create a qmlplugin?
+
+
+** What do you mean? Can you explain your particular issue in a bug request in qtodotxt2? in the best practice above they advice to avoid deep integration and use properties as much as possible. so far I could use properties for everything but one place where I added a method on maincontroller
